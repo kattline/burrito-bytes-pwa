@@ -1,0 +1,128 @@
+/* ---------------- GLOBAL ---------------- */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #fff8f0;
+  color: #5a3e2b;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+  background: linear-gradient(135deg, #ff6b2d, #d35400);
+  padding: 40px 20px;
+  color: white;
+  text-align: center;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  font-size: 38px;
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 14px;
+  margin-top: 12px;
+  opacity: 0.95;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.hours {
+  font-size: 13px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* ---------------- CATEGORY TITLE ---------------- */
+h2 {
+  margin: 40px 20px 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #d35400;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 50px;
+  height: 4px;
+  background: #ff9e4a;
+  border-radius: 2px;
+}
+
+/* ---------------- GRID LAYOUT ---------------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ---------------- FOOD CARD ---------------- */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+
+  /* neumorphic shadow */
+  box-shadow:
+    4px 4px 12px rgba(0,0,0,0.12),
+    -4px -4px 12px rgba(255,255,255,0.8);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    6px 6px 16px rgba(0,0,0,0.18),
+    -4px -4px 12px rgba(255,255,255,0.9);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+  font-weight: 600;
+  color: #3e2a1d;
+}
+
+.price {
+  font-size: 20px;
+  color: #e15c1d;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* ---------------- INSTALL BUTTON ---------------- */
+#installBtn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #ff6b2d, #d35400);
+  color: white;
+  border: none;
+  border-radius: 30px;
+
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#installBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
